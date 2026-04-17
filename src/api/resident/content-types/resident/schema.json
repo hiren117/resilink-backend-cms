@@ -1,0 +1,64 @@
+{
+  "kind": "collectionType",
+  "collectionName": "residents",
+  "info": {
+    "singularName": "resident",
+    "pluralName": "residents",
+    "displayName": "Resident"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "fullName": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "contactNo": {
+      "type": "string"
+    },
+    "currentRole": {
+      "type": "enumeration",
+      "enum": [
+        "JR1",
+        "JR2",
+        "JR3"
+      ]
+    },
+    "institute": {
+      "type": "string"
+    },
+    "specialty": {
+      "type": "enumeration",
+      "enum": [
+        "General Medicine",
+        "General Surgery",
+        "Pediatrics",
+        "OBG",
+        "Orthopedics",
+        "Radiology",
+        "Anaesthesiology",
+        "Dermatology",
+        "Psychiatry",
+        "ENT",
+        "Ophthalmology",
+        "Pathology",
+        "Microbiology",
+        "Pharmacology",
+        "Community Medicine",
+        "Pulmonary Medicine",
+        "Emergency Medicine",
+        "Nuclear Medicine",
+        "PMR",
+        "Transfusion Medicine",
+        "Other"
+      ]
+    },
+    "password": {
+      "type": "string"
+    }
+  }
+}

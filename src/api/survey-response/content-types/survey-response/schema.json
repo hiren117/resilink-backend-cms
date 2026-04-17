@@ -1,0 +1,35 @@
+{
+  "kind": "collectionType",
+  "collectionName": "survey_responses",
+  "info": {
+    "singularName": "survey-response",
+    "pluralName": "survey-responses",
+    "displayName": "SurveyResponse"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "resident": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::resident.resident"
+    },
+    "q1_stipend_rating": {
+      "type": "integer"
+    },
+    "q2_work_hours": {
+      "type": "string"
+    },
+    "q3_toxicity_comment": {
+      "type": "string"
+    },
+    "q4_hands_on_satisfied": {
+      "type": "boolean"
+    },
+    "q5_future_recommendation": {
+      "type": "text"
+    }
+  }
+}
